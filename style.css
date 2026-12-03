@@ -1,4 +1,4 @@
-* {
+- {
   box-sizing: border-box;
 }
 
@@ -226,4 +226,12 @@ button {
   border-radius: 10px;
   padding: 0.9rem 1rem;
   margin-top: 1.25rem;
+}
+
+/* Added border around the page */
+body {
+  border: 12px solid #ffd500;
+  outline: 4px solid #1b1b1b;
+  outline-offset: -12px;
+  min-height: 100vh;
 }
