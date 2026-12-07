@@ -8,14 +8,22 @@ body {
   margin: 0;
   padding: 2rem 1rem 4rem;
   min-height: 100vh;
-  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
-  color: #1b1b1b;
-  background-color: #f4f6fb;
-  background-image: radial-gradient(#d8dfec 2px, transparent 2px);
-  background-size: 24px 24px;
-  border: 12px solid #ff0400;
-  outline: 4px solid #111111;
-  outline-offset: -12px;
+  font-family: "Trebuchet MS", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #181716;
+  /* Crisp retail canvas with subtle top brand strip & faint light-gray grid */
+  background-color: #ffffff;
+  background-image:
+    /* Top LEGO red & yellow storefront accent bar */
+    linear-gradient(to right, #e3000b 0 65%, #ffed00 65% 100%),
+    /* Subtle storefront layout grid */
+    linear-gradient(to right, rgba(24, 23, 22, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 23, 22, 0.035) 1px, transparent 1px);
+  background-size: 100% 8px, 32px 32px, 32px 32px;
+  background-position: 0 0, 0 8px, 0 8px;
+  background-repeat: no-repeat, repeat, repeat;
+  border: 10px solid #811919;
+  outline: 3px solid #000000;
+  outline-offset: -10px;
   overflow-x: hidden;
 }
 
@@ -91,8 +99,8 @@ hr {
   border-radius: 999px;
   background: linear-gradient(
     90deg,
-    #d01012 0% 25%,
-    #ffd500 25% 50%,
+    #E3000B 0% 25%,
+    #FFED00 25% 50%,
     #0055bf 50% 75%,
     #00852b 75% 100%
   );
@@ -101,7 +109,7 @@ hr {
 /* Centered radio buttons and labels */
 input[type="radio"] {
   display: inline-block;
-  accent-color: #0055bf;
+  accent-color: #bf0000;
   width: 18px;
   height: 18px;
   margin-left: calc(50% - 65px);
@@ -140,7 +148,7 @@ label {
 
 #colorWord {
   font-style: italic;
-  color: #0055bf;
+  color: #bf1000;
   min-height: 1.2em;
 }
 
@@ -151,12 +159,13 @@ label {
 .lego-input {
   display: block;
   width: 100%;
+  min-width: 0;
   padding: 0.75rem 0.9rem;
   font-size: 1rem;
   font-family: inherit;
   color: #111827;
   background-color: #ffffff;
-  border: 3px solid #cbd5e1;
+  border: 3px solid #e97272;
   border-radius: 8px;
   margin-bottom: 0.85rem;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
@@ -186,10 +195,10 @@ button {
 }
 
 #colorbutton {
-  background-color: #ffd500;
-  color: #1b1b1b;
-  border: 3px solid #c9a200;
-  box-shadow: 0 4px 0 #c9a200;
+  background-color: #003cff;
+  color: #e9e8e8;
+  border: 3px solid #004ac9;
+  box-shadow: 0 4px 0 #0021c9;
   vertical-align: middle;
 }
 
@@ -207,19 +216,19 @@ button {
   width: 100%;
   margin-top: 0.5rem;
   padding: 0.9rem 1.25rem;
-  background-color: #0055bf;
+  background-color: #bf0a00;
   color: #ffffff;
-  border: 3px solid #003882;
-  box-shadow: 0 5px 0 #003882;
+  border: 3px solid #820000;
+  box-shadow: 0 5px 0 #820000;
 }
 
 .results:hover {
-  background-color: #0063de;
+  background-color: #de0000;
 }
 
 .results:active {
   transform: translateY(3px);
-  box-shadow: 0 2px 0 #003882;
+  box-shadow: 0 2px 0 #820000;
 }
 
 /* Score readout */
@@ -259,3 +268,28 @@ button {
     margin-left: calc(50% - 55px);
     margin-bottom: 0.75rem;
   }
+
+  label {
+    min-width: 75px;
+    padding: 0.25rem 0;
+  }
+
+  #favcolor {
+    margin-left: calc(50% - 125px);
+    width: 54px;
+    height: 38px;
+  }
+
+  #colorbutton {
+    padding: 0.65rem 0.95rem;
+    font-size: 0.85rem;
+  }
+}
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  background-color: rgb(255, 255, 255);
+  border: 3px solid #390606;
+  padding: 50px;
+  border-radius: 20px;
+}
